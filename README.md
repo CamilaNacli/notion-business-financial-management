@@ -4,6 +4,10 @@
 
 Project category: Financial Operations & Business Administration · Professional portfolio: **Camila Nacli**
 
+> **Finance Operations & Payment Tracking — this portfolio category has 2 projects:**<br>
+> **1. Financial Reporting & Dashboard** — [Case study](https://github.com/CamilaNacli/finance-operations-payment-tracking#readme) · [Live dashboard](https://naclisolucoes.com/portfolio-camila-nacli/finance-operations-payment-tracking/invoice-dashboard/)<br>
+> **2. Financial Workflow & Payment Reminders** — *this repository* · [Live workspace presentation](https://camilanacli.github.io/notion-business-financial-management/)
+
 → [View the live presentation](https://camilanacli.github.io/notion-business-financial-management/) · [View the workspace page in my portfolio](https://naclisolucoes.com/portfolio-camila-nacli/finance-operations-payment-tracking/notion-business-financial-management-workspace/) · [Professional portfolio](https://naclisolucoes.com/portfolio-camila-nacli/)
 
 > **Professional Portfolio Demonstration** — The screenshots in this repository are anonymized captures of a workspace structure I organized and used in a real professional environment. They are not an interactive or functional copy of the original Notion workspace. To protect business confidentiality and personal information, identifying details have been removed or anonymized. Financial figures displayed in this portfolio are illustrative and do not represent actual company financial data. The workspace structure and documented workflows have been preserved for professional presentation purposes.
