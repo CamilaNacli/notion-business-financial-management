@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notion Business &amp; Financial Management Workspace — Camila Nacli</title>
+<meta name="description" content="Case study: a centralized Notion workspace for business operations, financial resources, process documentation, recurring payment tracking, payment calendars, assigned responsibilities and email reminders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#172235;--navy-2:#22314B;--gold:#9C7F4F;--gold-dark:#765E33;--gold-light:#D4B77E;--muted:#5E6573;--text:#3B4252;--bg:#FAF8F3;--line:#E6DDCB;--paid:#4F9A55;--pending:#D9443B}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--navy);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .narrow{max-width:760px;margin-left:auto;margin-right:auto}
+  .serif{font-family:"Cormorant Garamond",Baskervville,Georgia,serif}
+  header.hero{padding:40px 0 48px;text-align:center}
+  .back{display:inline-block;font-size:14px;font-weight:500;text-decoration:none;margin-bottom:28px}
+  .back:hover{text-decoration:underline}
+  .top{text-align:left}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:#4A5262;margin:0 0 14px}
+  h1{font-family:"Cormorant Garamond",Baskervville,Georgia,serif;font-weight:500;color:var(--gold);font-size:clamp(34px,6.4vw,56px);line-height:1.1;letter-spacing:.02em;margin:0 0 18px}
+  .subtitle{font-size:16.5px;color:var(--text);max-width:720px;margin:0 auto 22px}
+  .divider{width:72px;height:0;border:0;border-top:1px solid var(--gold);opacity:.7;margin:0 auto 22px}
+  .tags{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 26px}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:190px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--navy)}
+  .btn.primary{background:var(--navy);color:var(--gold-light)}
+  .btn.primary:hover{background:var(--navy-2)}
+  .btn.secondary{color:var(--navy);background:transparent}
+  .btn.secondary:hover{background:rgba(23,34,53,.06)}
+  .notice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:18px 22px;font-size:14.5px;color:var(--text);margin:0 auto}
+  .notice strong{color:var(--navy)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+  h2{font-family:"Cormorant Garamond",Baskervville,Georgia,serif;font-weight:600;font-size:clamp(28px,4.4vw,38px);line-height:1.15;color:var(--navy);margin:0 0 18px}
+  h3{font-size:17px;font-weight:600;margin:28px 0 10px;color:var(--navy)}
+  p{margin:0 0 14px;color:var(--text)}
+  .lead{font-size:17px}
+  figure{margin:26px 0 12px}
+  .shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:0 8px 22px rgba(23,34,53,.10);position:relative}
+  .shot img{display:block;width:100%;height:auto}
+  .shot .zoom{position:absolute;right:12px;bottom:12px;background:var(--navy);color:var(--gold-light);font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;opacity:.92}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;text-align:center}
+  .illustrative{display:inline-block;font-size:13px;font-weight:600;color:var(--gold-dark);background:#F3ECDD;border-radius:999px;padding:5px 14px;margin:4px 0 0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+  .chips li{font-size:13px;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .card h3{margin-top:0}
+  .card p:last-child{margin-bottom:0}
+  .dark{background:var(--navy);border-color:var(--navy)}
+  .dark h3{color:var(--gold-light)}
+  .dark p,.dark li{color:#DCE1EA}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--text)}
+  th{background:#F3ECDD;color:var(--navy);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .areas{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:18px 0}
+  .areas span{background:var(--navy);color:var(--gold-light);font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-align:center;border-radius:8px;padding:10px 4px}
+  .callout{display:flex;gap:12px;align-items:flex-start;background:#FBECEB;border-radius:10px;padding:14px 18px;margin:18px 0;color:var(--navy);font-size:15px}
+  .callout svg{flex:0 0 22px;margin-top:2px}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 14px 14px 52px;position:relative;font-size:14px;color:var(--text)}
+  .steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center}
+  ul.cols{columns:2;column-gap:32px;padding-left:20px;margin:12px 0}
+  ul.cols li{break-inside:avoid;margin-bottom:6px;color:var(--text)}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+  .skills .card ul{padding-left:18px;margin:8px 0 0}
+  .skills .card li{font-size:14.5px;margin-bottom:4px;color:var(--text)}
+  footer{border-top:1px solid var(--line);padding:44px 0 64px;text-align:center}
+  footer p{font-size:13.5px;color:var(--muted)}
+  /* Lightbox */
+  dialog.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0}
+  dialog.lb::backdrop{background:rgba(15,22,35,.92)}
+  .lb-inner{position:absolute;inset:0;display:flex;flex-direction:column}
+  .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;color:#fff;font-size:14px}
+  .lb-bar .t{opacity:.9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .lb-bar button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font:600 13px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+  .lb-stage{flex:1;overflow:auto;display:flex;align-items:flex-start;justify-content:center;padding:0 16px 20px;-webkit-overflow-scrolling:touch}
+  .lb-stage img{max-width:100%;height:auto;background:#fff;border-radius:6px;cursor:zoom-in;margin:auto}
+  .lb-stage.full{justify-content:flex-start}
+  .lb-stage.full img{max-width:none;cursor:zoom-out}
+  @media (max-width:820px){
+    .grid2{grid-template-columns:1fr}
+    .areas{grid-template-columns:repeat(4,1fr)}
+    .steps{grid-template-columns:1fr 1fr}
+    ul.cols{columns:1}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    .steps{grid-template-columns:1fr}
+    .areas{grid-template-columns:repeat(2,1fr)}
+    .btn{width:100%}
+    section{padding:44px 0}
+    table{font-size:13.5px}
+    th,td{padding:9px 10px}
+  }
+  @media (max-width:520px){.shot .zoom{font-size:11px;padding:4px 10px;right:8px;bottom:8px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><a class="back" href="https://naclisolucoes.com/portfolio-camila-nacli/finance-operations-payment-tracking/">← Back to Finance Operations &amp; Payment Tracking</a></div>
+    <p class="eyebrow">Case Study · Camila Nacli</p>
+    <h1>Notion Business &amp; Financial Management Workspace</h1>
+    <hr class="divider">
+    <p class="subtitle">Centralized Business Operations, Financial Resources, Process Documentation &amp; Payment Reminder Workflows</p>
+    <p class="tags">Financial Operations &amp; Business Administration · Notion · Workflow Management · Payment Reminders</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/CamilaNacli/notion-business-financial-management" target="_blank" rel="noopener">View Repository</a>
+      <a class="btn secondary" href="https://naclisolucoes.com/portfolio-camila-nacli/">Professional Portfolio</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap narrow">
+  <p class="notice"><strong>Professional portfolio demonstration.</strong> The screenshots on this page are anonymized captures of a workspace structure I organized and used in a real professional environment. They are static images, not an interactive or functional copy of the original Notion workspace. Identifying details have been removed or anonymized, and all financial figures are illustrative.</p>
+</div>
+
+<main>
+<section id="overview">
+  <div class="wrap narrow">
+    <p class="kicker">Project Overview</p>
+    <h2>A single place to run the business — and its payments</h2>
+    <p class="lead">This project showcases a centralized business and financial management workspace structured in Notion to organize administrative, operational, and financial workflows.</p>
+    <p>The workspace brings together business areas, process documentation, financial resources, recurring expenses, payment tracking, and assigned responsibilities within a centralized environment.</p>
+    <p>The financial management workflow also incorporates email reminders to notify the responsible team member about scheduled payments, supporting timely follow-up and operational continuity.</p>
+    <p>It is not a standalone software product: it is a business workspace I structured with Notion's own features — pages, databases, views, properties and reminders. My contribution was the structure itself: organizing the business areas and resources, documenting the workflow, assigning responsibility, and setting up payment tracking and reminders.</p>
+  </div>
+</section>
+
+<section id="architecture">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Workspace Architecture</p>
+      <h2>How the Finance area is organized</h2>
+      <p>The diagram shows the Finance area demonstrated in this case study, inside a broader business workspace. The internal structure of the other business areas is not part of this case study.</p>
+    </div>
+    <figure>
+      <button class="shot" type="button" data-full="docs/diagrams/workspace-architecture.svg" data-title="Workspace architecture"><img src="docs/diagrams/workspace-architecture.svg" alt="Workspace architecture: Business Workspace, Finance, three financial areas, the Financial Management page resources and the payments database views, statuses, reminders and email notifications." loading="lazy"><span class="zoom">Enlarge</span></button>
+    </figure>
+  </div>
+</section>
+
+<section id="business-workspace">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">01 · Centralized Business Workspace</p>
+      <h2>A navigation hub for 14 business areas</h2>
+      <p>The main workspace serves as a centralized navigation hub, organizing 14 business areas within a single interface. Its card-based structure provides clear access to departmental resources, operational activities, projects, team information, and internal processes.</p>
+    </div>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/01-business-workspace-overview.webp" data-title="01 · Centralized Business Workspace"><img src="docs/images/01-business-workspace-overview.webp" alt="Business workspace home in Notion with a gold banner and 14 navy cards for business areas." loading="lazy"><span class="zoom">Enlarge</span></button>
+      <figcaption>Anonymized screenshot · profile photo kept blurred</figcaption>
+    </figure>
+    <div class="narrow">
+      <div class="areas" aria-label="Business areas">
+        <span>Paid Traffic</span><span>Offer Log</span><span>Product</span><span>Finance</span><span>Tasks</span><span>Sales</span><span>Goals</span><span>Projects</span>
+        <span>Community</span><span>Meetings</span><span>Marketing</span><span>Processes</span><span>Team Members</span><span>Notes</span>
+      </div>
+      <p>This screen demonstrates the overall architecture and the organization of the business areas; the internal content of each area is not shown here. The workspace was also customized visually — banner, cover images and a profile photo, kept blurred for privacy.</p>
+      <ul class="chips"><li>Centralized business navigation</li><li>Cross-functional organization</li><li>Departmental workspace structure</li><li>Operational resource accessibility</li><li>Business information management</li><li>Visual workspace organization</li><li>Workspace customization</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="finance-workspace">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">02 · Finance Workspace</p>
+      <h2>Financial resources by category</h2>
+      <p>The Finance workspace organizes financial resources into three dedicated categories, giving centralized access to the documents, spreadsheets, dashboards and materials related to each routine.</p>
+    </div>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/02-finance-workspace-overview.webp" data-title="02 · Finance Workspace"><img src="docs/images/02-finance-workspace-overview.webp" alt="Finance workspace page with a gold FINANCE banner and three cards: Product Management, Affiliate Management and Financial Management." loading="lazy"><span class="zoom">Enlarge</span></button>
+    </figure>
+    <div class="narrow">
+      <table>
+        <thead><tr><th>Area</th><th>Focus</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Product Management</strong></td><td>Product Metrics and Dashboards</td></tr>
+          <tr><td><strong>Affiliate Management</strong></td><td>Affiliate Performance and Results</td></tr>
+          <tr><td><strong>Financial Management</strong></td><td>Revenue and Financial Metrics</td></tr>
+        </tbody>
+      </table>
+      <p>The internal dashboards of these three areas are not shown in this case study.</p>
+      <ul class="chips"><li>Financial resource organization</li><li>Product performance resources</li><li>Affiliate performance resources</li><li>Revenue tracking</li><li>Financial metrics organization</li><li>Spreadsheet and dashboard accessibility</li><li>Structured financial workflows</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">03 · Financial Management Resources &amp; Process Documentation</p>
+      <h2>Everything needed to run the routine, in one page</h2>
+      <p>The financial management page centralizes the resources required to execute recurring financial workflows. It includes assigned responsibilities, activity frequency, supporting documents, step-by-step video instructions, and quick access to spreadsheets and dashboards.</p>
+    </div>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/03-financial-management-resources.webp" data-title="03 · Financial Management Resources"><img src="docs/images/03-financial-management-resources.webp" alt="Financial Management page with properties (created time, daily frequency, assigned team member), an Important notice, Google Drive folder and video guide links, and Spreadsheet and Dashboard quick-access cards." loading="lazy"><span class="zoom">Enlarge</span></button>
+    </figure>
+    <div class="narrow">
+      <div class="callout" role="note">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2 23 21H1z" fill="#E03E3E"/><rect x="11" y="9" width="2" height="6" fill="#fff"/><circle cx="12" cy="17.6" r="1.2" fill="#fff"/></svg>
+        <span><strong>Important:</strong> the Google Drive folder below contains all the materials for this workflow, and the step-by-step video guide shows how to complete the task.</span>
+      </div>
+      <p>This notice sits at the top of the Resources section so that whoever runs the routine knows where the materials are and that a step-by-step video exists. The documented instructions guide team members to the relevant materials and explain how to complete the workflow, supporting process standardization, knowledge transfer, training, and operational continuity.</p>
+      <p>The video works as training material and operational documentation. Keeping every resource in one page supports continuity and makes it easier to hand the task over to another team member when needed.</p>
+      <table>
+        <thead><tr><th>Element on the page</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Created time · Frequency (Daily) · Assigned to</td><td>When the routine runs and who is responsible</td></tr>
+          <tr><td>Description</td><td>What the financial management routine covers</td></tr>
+          <tr><td>Important notice</td><td>Points to the materials and the video guide</td></tr>
+          <tr><td>Google Drive folder</td><td>Supporting materials for the workflow</td></tr>
+          <tr><td>Step-by-step video guide</td><td>Training and how-to documentation</td></tr>
+          <tr><td>Quick Access — Spreadsheet · Dashboard</td><td>Direct access to the working files</td></tr>
+        </tbody>
+      </table>
+      <ul class="chips"><li>Standard Operating Procedures (SOPs)</li><li>Process documentation</li><li>Workflow standardization</li><li>Knowledge management</li><li>Training documentation</li><li>Responsibility assignment</li><li>Resource centralization</li><li>Operational continuity</li><li>Task handover support</li></ul>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--muted)">Links to the original folders, spreadsheets, dashboards and videos are private and are not published.</p>
+    </div>
+  </div>
+</section>
+
+<section id="payments-tracker">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">04 · Monthly Payments Tracking</p>
+      <h2>Paid and pending obligations at a glance</h2>
+      <p>The monthly payments tracker provides a structured database view for monitoring recurring expenses, payment due dates, financial amounts, and payment completion.</p>
+      <p>Completed payments are identified by green status indicators and checked payment boxes, while outstanding payments remain highlighted in red. The database structure supports financial follow-up and visibility of both completed and pending obligations.</p>
+    </div>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/04-monthly-payments-tracker.webp" data-title="04 · Monthly Payments Tracker"><img src="docs/images/04-monthly-payments-tracker.webp" alt="Payments table with blurred payment names, due dates in December 2026, notes, monthly frequency, Paid or Pending status, illustrative USD amounts and a Paid checkbox." loading="lazy"><span class="zoom">Enlarge</span></button>
+      <figcaption><span class="illustrative">Illustrative financial data — for demonstration purposes only.</span></figcaption>
+    </figure>
+    <div class="narrow">
+      <p><strong>Database properties:</strong> Payment Name · Due Date · Notes · Frequency · Status · Amount · Paid</p>
+      <table>
+        <thead><tr><th>Status</th><th>How it appears</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot" style="background:var(--paid)"></span><strong>Paid</strong></td><td>Green status indicator · Paid checkbox selected</td><td>Payment recorded as completed</td></tr>
+          <tr><td><span class="dot" style="background:var(--pending)"></span><strong>Pending</strong></td><td>Red status indicator · Paid checkbox not selected</td><td>Payment remains outstanding</td></tr>
+        </tbody>
+      </table>
+      <p>The demonstration records visible in the screenshot show 5 completed and 11 pending payments for December 2026. These numbers refer only to the illustrative records shown, not to the full set of records in the original workspace. Payment names are blurred.</p>
+      <p><strong>Outstanding balance.</strong> Because the table lists both completed and pending payments, a plain sum of the Amount column includes both. The outstanding balance is followed through a view restricted to pending items — the database also has a dedicated <em>Outstanding Payments</em> view — or, alternatively, a conditional formula that counts only unpaid items. The original total is not shown.</p>
+      <ul class="chips"><li>Accounts payable tracking</li><li>Payment completion tracking</li><li>Outstanding payment monitoring</li><li>Recurring expense management</li><li>Due date management</li><li>Financial database organization</li><li>Status indicators</li><li>Checkbox-based tracking</li><li>Filtered database views</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="payment-calendar">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">05 – 06 · Monthly Payment Calendar</p>
+      <h2>The same records, in chronological order</h2>
+      <p>The two screenshots below are two parts of the <strong>same</strong> monthly calendar view for December 2026 — not separate calendars.</p>
+    </div>
+    <h3 class="narrow">Part 01 — completed payments at the start of the month</h3>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/05-monthly-payment-calendar-part-01.webp" data-title="05 · Monthly Payment Calendar — Part 01"><img src="docs/images/05-monthly-payment-calendar-part-01.webp" alt="Calendar view, first week of December 2026, with green cards marked Paid, illustrative amounts and checked Paid boxes." loading="lazy"><span class="zoom">Enlarge</span></button>
+      <figcaption>Green background · Paid status · illustrative amount · Paid checkbox selected</figcaption>
+    </figure>
+    <h3 class="narrow">Part 02 — pending payments through the end of the month</h3>
+    <figure>
+      <button class="shot" type="button" data-full="docs/images/06-monthly-payment-calendar-part-02.webp" data-title="06 · Monthly Payment Calendar — Part 02"><img src="docs/images/06-monthly-payment-calendar-part-02.webp" alt="Calendar view, December 6 to January 2, with light red cards marked Pending, illustrative amounts and unchecked Paid boxes through December 31." loading="lazy"><span class="zoom">Enlarge</span></button>
+      <figcaption>Light red background · Pending status · illustrative amount · Paid checkbox not selected</figcaption>
+    </figure>
+    <div class="narrow">
+      <p style="text-align:center"><span class="illustrative">Illustrative financial data — for demonstration purposes only.</span></p>
+      <p>The monthly payment calendar provides a chronological view of financial commitments, allowing the responsible team member to monitor completed payments and upcoming obligations by due date.</p>
+      <p>Completed payments are displayed in green, while outstanding payments are highlighted in red. The calendar complements the detailed payments database by providing an alternative visual perspective for financial planning and follow-up.</p>
+      <div class="grid2">
+        <div class="card"><h3>Table view</h3><p>The detailed record of each payment: name, due date, notes, frequency, status, amount and the Paid checkbox.</p></div>
+        <div class="card"><h3>Calendar view</h3><p>The same obligations placed on their due dates, so the month can be read at a glance. Dates, amounts and statuses match the table.</p></div>
+      </div>
+      <ul class="chips"><li>Monthly financial planning</li><li>Payment scheduling</li><li>Upcoming payment monitoring</li><li>Completed payment visibility</li><li>Recurring expense organization</li><li>Calendar-based financial management</li><li>Visual status indicators</li><li>Alternative database views</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="email-reminders">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Payment Responsibility &amp; Email Reminders</p>
+      <h2>Every payment had an owner — and a reminder</h2>
+      <p>To support timely payment execution, the financial workflow included scheduled payment reminders and email notifications for the designated team member.</p>
+      <p>The responsible person's email was associated with Notion, allowing payment reminders to be delivered directly to their inbox.</p>
+      <p>This workflow supported financial follow-up by connecting scheduled payment obligations with assigned responsibilities and reminder notifications. Once a payment was completed, its status could be updated in the payments database.</p>
+      <p>In the original operation, one specific team member was responsible for following the due dates and making the payments on the scheduled dates. The reminders came from Notion's own reminder and notification features. Payments were not executed automatically: the responsible person received the reminder, made the payment and then updated the record.</p>
+    </div>
+    <h3 class="narrow" id="workflow">Operational workflow</h3>
+    <figure>
+      <button class="shot" type="button" data-full="docs/diagrams/payment-reminder-workflow.svg" data-title="Operational workflow"><img src="docs/diagrams/payment-reminder-workflow.svg" alt="Eight-step workflow diagram: payment recorded, due date and recurrence, owner identified, reminder configured, email notification, payment completed, Paid checkbox selected, status updated." loading="lazy"><span class="zoom">Enlarge</span></button>
+    </figure>
+    <div class="narrow">
+      <ol class="steps">
+        <li>Payment recorded in the database</li>
+        <li>Due date and recurrence defined</li>
+        <li>Responsible team member identified</li>
+        <li>Payment reminder configured</li>
+        <li>Email notification delivered to the responsible team member</li>
+        <li>Payment completed by the responsible person</li>
+        <li>Paid checkbox selected</li>
+        <li>Payment status updated</li>
+      </ol>
+      <div class="card dark">
+        <h3>Operational benefits</h3>
+        <ul class="cols">
+          <li>Clear payment ownership</li><li>Proactive financial follow-up</li><li>Scheduled payment reminders</li><li>Email-based notifications</li><li>Improved visibility of upcoming obligations</li><li>Support for timely payment execution</li><li>Reduced reliance on manual memory-based follow-up</li><li>Operational accountability</li><li>Recurring workflow management</li>
+        </ul>
+      </div>
+      <p style="margin-top:16px;font-size:13.5px;color:var(--muted)">The email reminder workflow is described based on the original operational process. Private email addresses, notification settings, and internal business resources are not publicly disclosed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap narrow">
+    <p class="kicker">Key Features</p>
+    <h2>What the workspace brings together</h2>
+    <ul class="cols">
+      <li>Centralized Business Workspace</li><li>Departmental Navigation</li><li>Financial Resource Organization</li><li>Process Documentation</li><li>Step-by-Step Workflow Instructions</li><li>Knowledge Management</li><li>Assigned Responsibilities</li><li>Spreadsheet and Dashboard Accessibility</li><li>Accounts Payable Tracking</li><li>Recurring Expense Management</li><li>Payment Due Date Monitoring</li><li>Paid and Pending Status Indicators</li><li>Monthly Payment Calendar</li><li>Multiple Database Views</li><li>Scheduled Payment Reminders</li><li>Email Notifications</li><li>Financial Follow-up</li><li>Operational Accountability</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="kicker">Professional Skills Demonstrated</p>
+      <h2>Structuring operations, not just using a tool</h2>
+      <p>Notion is the tool. The skill is organizing and structuring business, administrative, operational and financial processes — defining where information lives, who is responsible, how the work is documented and how recurring activities are followed up.</p>
+    </div>
+    <div class="skills">
+      <div class="card"><h3>Business &amp; Administrative Operations</h3><ul><li>Business Operations</li><li>Administrative Management</li><li>Executive Support</li><li>Operational Support</li><li>Cross-Functional Organization</li><li>Information Management</li><li>Digital Workspace Management</li></ul></div>
+      <div class="card"><h3>Financial Administration</h3><ul><li>Financial Administration</li><li>Accounts Payable Tracking</li><li>Financial Follow-up</li><li>Recurring Expense Management</li><li>Payment Monitoring</li><li>Due Date Management</li><li>Financial Resource Organization</li></ul></div>
+      <div class="card"><h3>Process &amp; Workflow Management</h3><ul><li>Standard Operating Procedures (SOPs)</li><li>Process Documentation</li><li>Workflow Management</li><li>Responsibility Assignment</li><li>Knowledge Management</li><li>Training Documentation</li><li>Recurring Activity Management</li><li>Operational Continuity</li><li>Task Handover Support</li></ul></div>
+      <div class="card"><h3>Notifications &amp; Operational Follow-up</h3><ul><li>Payment Reminder Configuration</li><li>Email Notification Workflows</li><li>Scheduled Activity Monitoring</li><li>Proactive Follow-up</li><li>Operational Accountability</li><li>Responsibility-Based Workflow Management</li></ul></div>
+      <div class="card"><h3>Notion &amp; Digital Workspace Management</h3><ul><li>Notion Workspace Organization</li><li>Notion Databases</li><li>Gallery Views</li><li>Table Views</li><li>Calendar Views</li><li>Database Properties</li><li>Status Indicators</li><li>Filtered Views</li><li>Reminder Configuration</li><li>Visual Workspace Organization</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap narrow">
+    <p class="kicker">Tools and Platforms</p>
+    <ul class="chips"><li>Notion</li><li>Notion Databases</li><li>Notion Calendar Views</li><li>Notion Reminders</li><li>Email Notifications</li><li>Google Drive</li><li>Spreadsheets</li><li>Financial Dashboards</li><li>Process Documentation</li><li>Video-Based Workflow Instructions</li></ul>
+  </div>
+</section>
+
+<section id="confidentiality">
+  <div class="wrap narrow">
+    <p class="kicker">Confidentiality Notice</p>
+    <div class="notice">
+      <p>To protect business confidentiality and personal information, identifying details have been removed or anonymized. Financial figures displayed in this portfolio are illustrative and do not represent actual company financial data. The workspace structure and documented workflows have been preserved for professional presentation purposes.</p>
+      <p style="margin-bottom:0">The email reminder workflow is described based on the original operational process. Private email addresses, notification settings, and internal business resources are not publicly disclosed.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/CamilaNacli/notion-business-financial-management" target="_blank" rel="noopener">GitHub Repository</a>
+      <a class="btn secondary" href="https://naclisolucoes.com/portfolio-camila-nacli/">Back to Portfolio</a>
+    </div>
+    <p style="margin-top:22px">Camila Nacli · Professional Portfolio · Related project: <a href="https://github.com/CamilaNacli/finance-operations-payment-tracking" target="_blank" rel="noopener">Finance Operations &amp; Payment Tracking</a></p>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Enlarged image">
+  <div class="lb-inner">
+    <div class="lb-bar"><span class="t" id="lb-title"></span><span><button type="button" id="lb-size">Actual size</button> <button type="button" id="lb-close">Close ✕</button></span></div>
+    <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  </div>
+</dialog>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),img=document.getElementById('lb-img'),stage=document.getElementById('lb-stage'),title=document.getElementById('lb-title'),size=document.getElementById('lb-size');
+  function setFull(on){stage.classList.toggle('full',on);size.textContent=on?'Fit to screen':'Actual size';}
+  document.querySelectorAll('.shot').forEach(function(b){
+    b.addEventListener('click',function(){
+      img.src=b.getAttribute('data-full');img.alt=b.querySelector('img').alt;title.textContent=b.getAttribute('data-title')||'';
+      setFull(false);
+      if(lb.showModal){lb.showModal();}else{window.open(img.src,'_blank');}
+    });
+  });
+  size.addEventListener('click',function(){setFull(!stage.classList.contains('full'));});
+  img.addEventListener('click',function(){setFull(!stage.classList.contains('full'));});
+  document.getElementById('lb-close').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(e){if(e.target===stage){lb.close();}});
+})();
+</script>
+</body>
+</html>
