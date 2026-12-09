@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Workspace Architecture — Finance area</title>
+  <desc id="d">Business Workspace contains Finance. Finance contains Product Management, Affiliate Management and Financial Management. Financial Management contains assigned responsibility, daily workflow, process documentation, Google Drive resources, a step-by-step video guide, a spreadsheet, a dashboard and a payments database. The payments database has monthly payments, outstanding payments and monthly calendar views, paid and pending status, scheduled payment reminders and email notifications.</desc>
+  <style>
+    .navy{fill:#172235}
+    .gold{fill:#D4B77E}
+    .lt{fill:#FFFFFF;stroke:#D8CBB0;stroke-width:1.2}
+    .h{font-size:17px;font-weight:600;text-anchor:middle}
+    .s{font-size:12.5px;text-anchor:middle}
+    .li{font-size:14.5px;fill:#172235}
+    .ln{fill:none;stroke:#9C7F4F;stroke-width:1.8}
+    .dot{fill:#9C7F4F}
+  </style>
+  <rect width="1240" height="740" fill="#FAF8F3"/>
+  <text x="620" y="44" text-anchor="middle" fill="#9C7F4F" font-size="12" font-weight="500" letter-spacing="4">WORKSPACE ARCHITECTURE</text>
+
+  <!-- Business Workspace -->
+  <rect class="navy" x="445" y="70" width="350" height="62" rx="14"/>
+  <text class="h" x="620" y="98" fill="#D4B77E">Business Workspace</text>
+  <text class="s" x="620" y="119" fill="#C9CFDA">Central hub · 14 business areas</text>
+  <path class="ln" d="M620 132 V168"/>
+
+  <!-- Finance -->
+  <rect class="navy" x="520" y="168" width="200" height="50" rx="12"/>
+  <text class="h" x="620" y="199" fill="#D4B77E">Finance</text>
+  <path class="ln" d="M620 218 V244 H240 V270 M620 244 V270 M620 244 H1000 V270"/>
+
+  <!-- Three areas -->
+  <rect class="lt" x="90" y="270" width="300" height="62" rx="12"/>
+  <text class="h" x="240" y="298" fill="#172235">Product Management</text>
+  <text class="s" x="240" y="318" fill="#5E6573">Product Metrics and Dashboards</text>
+  <rect class="lt" x="470" y="270" width="300" height="62" rx="12"/>
+  <text class="h" x="620" y="298" fill="#172235">Affiliate Management</text>
+  <text class="s" x="620" y="318" fill="#5E6573">Affiliate Performance and Results</text>
+  <rect class="navy" x="850" y="270" width="300" height="62" rx="12"/>
+  <text class="h" x="1000" y="298" fill="#D4B77E">Financial Management</text>
+  <text class="s" x="1000" y="318" fill="#C9CFDA">Revenue and Financial Metrics</text>
+
+  <path class="ln" d="M1000 332 V362 H645 V392 M1000 362 H1015 V392"/>
+
+  <!-- Financial Management page -->
+  <rect class="lt" x="470" y="392" width="350" height="316" rx="14"/>
+  <text x="494" y="424" fill="#9C7F4F" font-size="12" font-weight="600" letter-spacing="2">FINANCIAL MANAGEMENT PAGE</text>
+  <g>
+    <circle class="dot" cx="500" cy="458" r="3.5"/><text class="li" x="514" y="463">Assigned Responsibility</text>
+    <circle class="dot" cx="500" cy="492" r="3.5"/><text class="li" x="514" y="497">Daily Workflow</text>
+    <circle class="dot" cx="500" cy="526" r="3.5"/><text class="li" x="514" y="531">Process Documentation</text>
+    <circle class="dot" cx="500" cy="560" r="3.5"/><text class="li" x="514" y="565">Google Drive Resources</text>
+    <circle class="dot" cx="500" cy="594" r="3.5"/><text class="li" x="514" y="599">Step-by-Step Video Guide</text>
+    <circle class="dot" cx="500" cy="628" r="3.5"/><text class="li" x="514" y="633">Spreadsheet</text>
+    <circle class="dot" cx="500" cy="662" r="3.5"/><text class="li" x="514" y="667">Dashboard</text>
+  </g>
+
+  <!-- Payments Database -->
+  <rect class="navy" x="850" y="392" width="330" height="316" rx="14"/>
+  <text x="874" y="424" fill="#D4B77E" font-size="12" font-weight="600" letter-spacing="2">PAYMENTS DATABASE</text>
+  <g fill="#FAF8F3" font-size="14.5">
+    <circle class="gold" cx="880" cy="458" r="3.5"/><text x="894" y="463">Monthly Payments View</text>
+    <circle class="gold" cx="880" cy="496" r="3.5"/><text x="894" y="501">Outstanding Payments View</text>
+    <circle class="gold" cx="880" cy="534" r="3.5"/><text x="894" y="539">Monthly Calendar View</text>
+    <circle class="gold" cx="880" cy="572" r="3.5"/><text x="894" y="577">Paid and Pending Status</text>
+    <circle class="gold" cx="880" cy="610" r="3.5"/><text x="894" y="615">Scheduled Payment Reminders</text>
+    <circle class="gold" cx="880" cy="648" r="3.5"/><text x="894" y="653">Email Notifications</text>
+  </g>
+
+  <g fill="#5E6573" font-size="13.5">
+    <text x="90" y="440">The Finance area shown here sits inside</text>
+    <text x="90" y="462">a broader business workspace.</text>
+    <text x="90" y="494">The internal structure of the other</text>
+    <text x="90" y="516">business areas is not part of this</text>
+    <text x="90" y="538">case study.</text>
+  </g>
+</svg>

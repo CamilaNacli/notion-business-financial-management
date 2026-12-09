@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Payment Responsibility &amp; Email Reminder Workflow</title>
+  <desc id="d">Eight steps: payment recorded in the database; due date and recurrence defined; responsible team member identified; payment reminder configured; email notification delivered to the responsible team member; payment completed by the responsible person; Paid checkbox selected; payment status updated.</desc>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9C7F4F"/>
+    </marker>
+    <style>
+      .card{fill:#172235}
+      .ic{fill:none;stroke:#D4B77E;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+      .num{fill:#9C7F4F}
+      .numt{fill:#FAF8F3;font-size:15px;font-weight:600;text-anchor:middle}
+      .ttl{fill:#FAF8F3;font-size:17px;font-weight:600;text-anchor:middle}
+      .sub{fill:#C9CFDA;font-size:13.5px;text-anchor:middle}
+      .flow{fill:none;stroke:#9C7F4F;stroke-width:2.2}
+    </style>
+  </defs>
+  <rect width="1240" height="600" fill="#FAF8F3"/>
+  <text x="620" y="44" text-anchor="middle" fill="#9C7F4F" font-size="12" font-weight="500" letter-spacing="4">OPERATIONAL WORKFLOW</text>
+  <text x="620" y="80" text-anchor="middle" fill="#172235" font-family="'Cormorant Garamond', Georgia, serif" font-size="32" font-weight="600">Payment Responsibility &amp; Email Reminders</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(40,120)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">1</text>
+    <g class="ic" transform="translate(130,72)"><ellipse cx="0" cy="-16" rx="20" ry="7"/><path d="M-20 -16 v32 c0 4 9 7 20 7 s20 -3 20 -7 v-32"/><path d="M-20 0 c0 4 9 7 20 7 s20 -3 20 -7"/></g>
+    <text class="ttl" x="130" y="134">Payment recorded</text>
+    <text class="sub" x="130" y="158">Entry created in the</text><text class="sub" x="130" y="176">payments database</text>
+  </g>
+  <g transform="translate(340,120)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">2</text>
+    <g class="ic" transform="translate(130,72)"><rect x="-21" y="-18" width="42" height="38" rx="5"/><path d="M-21 -6 h42 M-11 -24 v10 M11 -24 v10"/><path d="M-9 8 h4 M3 8 h4"/></g>
+    <text class="ttl" x="130" y="134">Due date &amp; recurrence</text>
+    <text class="sub" x="130" y="158">Due date and frequency</text><text class="sub" x="130" y="176">defined for the payment</text>
+  </g>
+  <g transform="translate(640,120)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">3</text>
+    <g class="ic" transform="translate(130,72)"><circle cx="0" cy="-10" r="10"/><path d="M-19 20 c0 -12 8 -18 19 -18 s19 6 19 18"/></g>
+    <text class="ttl" x="130" y="134">Owner identified</text>
+    <text class="sub" x="130" y="158">Responsible team member</text><text class="sub" x="130" y="176">assigned to the payment</text>
+  </g>
+  <g transform="translate(940,120)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">4</text>
+    <g class="ic" transform="translate(130,72)"><path d="M-16 10 v-10 a16 16 0 0 1 32 0 v10 l5 6 h-42 z"/><path d="M-5 21 a5 5 0 0 0 10 0"/><path d="M0 -22 v-4"/></g>
+    <text class="ttl" x="130" y="134">Reminder configured</text>
+    <text class="sub" x="130" y="158">Payment reminder set</text><text class="sub" x="130" y="176">for the scheduled date</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(40,370)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">5</text>
+    <g class="ic" transform="translate(130,72)"><rect x="-22" y="-15" width="44" height="31" rx="4"/><path d="M-21 -13 l21 16 l21 -16"/></g>
+    <text class="ttl" x="130" y="134">Email notification</text>
+    <text class="sub" x="130" y="158">Reminder delivered to the</text><text class="sub" x="130" y="176">responsible team member</text>
+  </g>
+  <g transform="translate(340,370)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">6</text>
+    <g class="ic" transform="translate(130,72)"><rect x="-24" y="-16" width="48" height="32" rx="5"/><path d="M-24 -6 h48"/><path d="M-15 8 h12"/></g>
+    <text class="ttl" x="130" y="134">Payment completed</text>
+    <text class="sub" x="130" y="158">Payment made by the</text><text class="sub" x="130" y="176">responsible person</text>
+  </g>
+  <g transform="translate(640,370)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">7</text>
+    <g class="ic" transform="translate(130,72)"><rect x="-18" y="-18" width="36" height="36" rx="6"/><path d="M-9 0 l6 7 l12 -14"/></g>
+    <text class="ttl" x="130" y="134">Paid checkbox selected</text>
+    <text class="sub" x="130" y="158">Completion recorded</text><text class="sub" x="130" y="176">in the database</text>
+  </g>
+  <g transform="translate(940,370)">
+    <rect class="card" width="260" height="190" rx="18"/>
+    <circle class="num" cx="28" cy="28" r="15"/><text class="numt" x="28" y="33">8</text>
+    <g class="ic" transform="translate(130,72)"><circle cx="0" cy="0" r="20"/><path d="M-9 0 l6 7 l12 -14"/></g>
+    <text class="ttl" x="130" y="134">Status updated</text>
+    <text class="sub" x="130" y="158">Pending (red) becomes</text><text class="sub" x="130" y="176">Paid (green)</text>
+  </g>
+
+  <!-- Connectors -->
+  <path class="flow" d="M302 215 H336" marker-end="url(#ar)"/>
+  <path class="flow" d="M602 215 H636" marker-end="url(#ar)"/>
+  <path class="flow" d="M902 215 H936" marker-end="url(#ar)"/>
+  <path class="flow" d="M1070 312 V340 H170 V364" marker-end="url(#ar)"/>
+  <path class="flow" d="M302 465 H336" marker-end="url(#ar)"/>
+  <path class="flow" d="M602 465 H636" marker-end="url(#ar)"/>
+  <path class="flow" d="M902 465 H936" marker-end="url(#ar)"/>
+</svg>
